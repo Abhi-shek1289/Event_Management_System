@@ -35,6 +35,14 @@ Create the landing page with:
 ---
 
 ### Phase 2: Admin Module
+<img wi<img wi<img width="1918" height="1079" alt="Screenshot 2026-02-17 230031" src="https://github.com/user-attachments/assets/e0f717ea-862c-4d29-85c9-1d5506292fd6" />
+dth="1919" height="1079" alt="Screenshot 2026-02-17 230023" src="https://github.com/user-attachments/assets/7cc3e1dd-edc3-4784-bf1c-fdadcb497e9d" />
+<img width="1919" height="1079" alt="Screenshot 2026-02-17 230052" src="https://github.com/user-attachments/assets/c887f97b-4d29-4706-95c5-4d8dfd764194" />
+dth="19<img width="1901" height="1073" alt="Screenshot 2026-02-17 230041" src="https://github.com/user-attachments/assets/8eadced5-95ce-4e83-951c-2ed1396cb40c" />
+1<img width="1919" height="1079" alt="Screenshot 2026-02-17 225951" src="https://github.com/user-attachments/assets/b168121c-7440-4bd0-91ad-73657866ca06" />
+8" height="1079" alt="Screenshot 2026-02-17 225942" src="https://github.com/user-attachments/assets/3e820246-746e-44eb-9094-879631a07e2c" />
+<img width="191<img width="1918" height="1079" alt="Screenshot 2026-02-17 225927" src="https://github.com/user-attachments/assets/8a7bdc68-e2e6-4a07-ab69-724c0847a581" />
+3" height="1079" alt="Screenshot 2026-02-17 225912" src="https://github.com/user-attachments/assets/0f9026bc-c186-4ed5-8747-56520e286f84" />
 
 #### 2. Admin Login Page
 **Fields Required:**
